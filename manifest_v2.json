@@ -1,0 +1,34 @@
+{
+  "item": {
+    "id": "979868623375",
+    "restype": "watchface",
+    "name": "加州",
+    "description": "两种数字。一种经典。\n\n罗马数字与阿拉伯数字在同一张表盘上相遇。\n\n- 米白日期：混合数字刻度、真实星期与日期、红色秒针。\n- 深蓝月相：30 阶北半球近似月相随日期变化。\n- 息屏：纯黑盘面，仅保留日期及小时、分钟指针。\n\n仅适配 REDMI Watch 6（432 × 514），版本 1.0.0。购买后绑定对应爱发电账号即可安装。安装包经过离线回读、日期与月相逻辑模拟、指针安全区和息屏验证，尚未完成真机测试。月相为近似计算。\n\n个人设计复刻，参考 Apple Watch 原生 California 表盘，非官方联名。相关权利归属权利人，与 Apple、AstroBox、小米均无官方合作关系。月面素材来源 NASA SVS #5587。",
+    "preview": [
+      "media/01-米白走时.webp",
+      "media/02-深蓝月相走时.webp",
+      "media/03-息屏.webp",
+      "media/04-月相变化.webp",
+      "media/05-版权与来源声明.webp"
+    ],
+    "icon": "media/头像.webp",
+    "cover": "media/加州 · 两种数字。一种经典。-封面.webp",
+    "author": [
+      {
+        "name": "ymuye61",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/加州-REDMI-Watch-6-v1.0.0.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
