@@ -20,7 +20,18 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "小红书主页",
+      "url": "https://xhslink.com/o/58HETOfavvn",
+      "icon": "link"
+    },
+    {
+      "title": "小红书设计介绍",
+      "url": "https://xhslink.com/o/NaEwhPSJ7l",
+      "icon": "figma-logo"
+    }
+  ],
   "downloads": {
     "xmrw6": {
       "version": "1.0.0",
